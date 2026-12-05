@@ -1,1 +1,1 @@
-# ししゅんき=SHISHUNKI, Thinks of Spring, 思春期
+# ししゅんき=SHISHUNKI, Thinks of Springs, 思春期
